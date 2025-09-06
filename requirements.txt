@@ -1,0 +1,16 @@
+iniconfig==2.1.0
+-e file:///home/jaintp/git/repos/JaINT-cryPt
+linkify-it-py==2.0.3
+markdown-it-py==4.0.0
+mdit-py-plugins==0.5.0
+mdurl==0.1.2
+packaging==25.0
+pip==25.2
+platformdirs==4.4.0
+pluggy==1.6.0
+pygments==2.19.2
+pytest==8.4.2
+rich==14.1.0
+textual==6.1.0
+typing-extensions==4.15.0
+uc-micro-py==1.0.3

@@ -1,0 +1,33 @@
+[project]
+name = "JaiNT-cryPt"
+version = "0.1.0"
+description = "JaiNT-cryPt — modular encode/decode CLI + Rich CLI + TUI with history"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "rich>=13.7",
+  "textual>=0.56",
+]
+
+[project.scripts]
+# CLI entrypoint
+jaint-crypt = "jaint_crypt.cli:main"
+
+# Rich entrypoint
+jaint-crypt-cli = "jaint_crypt.rich:main"
+
+# TUI entrypoint
+jaint-crypt-tui = "jaint_crypt.tui:main"
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 100
+
+[dependency-groups]
+dev = [
+    "pip>=25.2",
+    "pytest>=8.4.2",
+    "pytest-cov>=6.2.1",
+]
